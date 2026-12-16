@@ -20,6 +20,9 @@ describe('invocation with no settings', function() {
 
     describe('should invoke a commonjs callback', function(){
         it('when given an existing module', assertResult('moduleA', 'commonjs moduleA'));
+        it('when given a one-character scope', assertResult('@a/module', 'commonjs @a/module'));
+        it('when given a one-character scoped name', assertResult('@organisation/b', 'commonjs @organisation/b'));
+        it('when given a subpath of a one-character scoped package', assertResult('@a/b/feature', 'commonjs @a/b/feature'));
         it('when given another existing module', assertResult('moduleB', 'commonjs moduleB'));
         it('when given another existing module for scoped package', assertResult('@organisation/moduleA', 'commonjs @organisation/moduleA'));
         it('when given an existing sub-module', assertResult('moduleA/sub-module', 'commonjs moduleA/sub-module'));

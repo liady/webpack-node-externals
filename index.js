@@ -1,7 +1,7 @@
 const utils = require('./utils');
 
 const scopedModuleRegex =
-    /@[a-zA-Z0-9][\w-.]+\/[a-zA-Z0-9][\w-.]+([a-zA-Z0-9./]+)?/;
+    /@[a-zA-Z0-9][\w-.]*\/[a-zA-Z0-9][\w-.]*([a-zA-Z0-9./]+)?/;
 
 function getModuleName(request, includeAbsolutePaths) {
     let req = request;
