@@ -64,6 +64,9 @@ exports.mockNodeModules = function mockNodeModules(structure){
         'moduleF' : {},
         '@organisation/moduleA':{},
         '@organisation/base-node':{},
+        '@a/module': {},
+        '@organisation/b': {},
+        '@a/b': {},
     };
 
     mockDir({
